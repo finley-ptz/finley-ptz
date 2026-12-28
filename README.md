@@ -1,10 +1,18 @@
 <h1 align="center">Hi! I'm Finley</h1>
+
 <h3 align="center">Filmmaker and AI enthusiast working at the intersection of visual storytelling, design, and technology.</h3>
 
 <p align="center">
   🌐 I’m currently working on <b>my own new Website</b><br>
   🌱 I’m currently learning <b>pretty much anything,</b> so don't be mad
 </p>
+
+<p align="center">
+  <a href="https://www.last.fm/user/finley-ptz" target="_blank" rel="noreferrer">
+    <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=finley-ptz&count=3&width=750&radius=0&header=0&time=0&logo=0&profile=off&username=0&avatar=0&loved=off" alt="Last.fm recently played" />
+  </a>
+</p>
+
 
 <h3 align="center">Connect with me</h3>
 <p align="center">
