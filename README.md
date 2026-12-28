@@ -1,4 +1,4 @@
-![Hi, I’m Finley](cover.png)
+![Hi, I’m Finley](finley-studio.png)
 
 <p align="center">I make films, build web apps and automate my home.<br>Right now I’m building my own website.</p>
 
