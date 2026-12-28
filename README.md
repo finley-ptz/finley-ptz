@@ -1,58 +1,22 @@
-<h1 align="center">Hi, I'm Finley 👋</h1>
+![Hi, I’m Finley](finley-studio.png)
 
-<p align="center">
-  Filmmaker &amp; AI enthusiast working at the intersection of<br>
-  <b>visual storytelling, design, and technology.</b>
-</p>
+<p align="center">I make films, build web apps and automate my home.<br>Right now I’m building my own website.</p>
 
-<br>
+<p align="center"><a href="https://x.com/olivrrmedia"><img alt="X" src="https://img.shields.io/badge/X-202022?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a> &nbsp; <a href="https://www.youtube.com/@finleyptz"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-202022?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a> &nbsp; <a href="https://www.instagram.com/finley.ptz/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-202022?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a></p>
 
-<p align="center">
-  <sub>CURRENTLY BUILDING WITH</sub><br>
-  <a href="https://claude.ai" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/finley-ptz/a10eb8d7ccf0d524f331f31c36215655/raw/coding.json&style=for-the-badge&logo=claude&logoColor=white&labelColor=0d1117" alt="Claude Code Status" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://chatgpt.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/finley-ptz/a10eb8d7ccf0d524f331f31c36215655/raw/codex.json&style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEuNjggMS43NSAxNi42NSAxNi41Ij48cGF0aCBkPSJNMTEuMjQ4IDE4LjI1cS0uODI1IDAtMS41NjgtLjMxNGE0LjMgNC4zIDAgMCAxLTEuMzItLjg3NCA0IDQgMCAwIDEtMS4zMDQuMjE0IDQgNCAwIDAgMS0yLjA0Ni0uNTQ0IDQuMjcgNC4yNyAwIDAgMS0xLjUxOC0xLjQ4NSA0IDQgMCAwIDEtLjU2LTIuMDk1cTAtLjQ4LjEzMS0xLjA0QTQuNCA0LjQgMCAwIDEgMi4wNCAxMC43MWE0LjA3IDQuMDcgMCAwIDEgLjAxNy0zLjQgNC4yIDQuMiAwIDAgMSAxLjA1Ni0xLjQxOCAzLjggMy44IDAgMCAxIDEuNi0uODQyIDMuOSAzLjkgMCAwIDEgLjc2LTEuNjgzcS41OTMtLjc1OSAxLjQ1MS0xLjE4OGE0LjA0IDQuMDQgMCAwIDEgMS44MzItLjQyOXEuODI1IDAgMS41NjcuMzEzLjc0Mi4zMTQgMS4zMi44NzVhNCA0IDAgMCAxIDEuMzA0LS4yMTVxMS4xMDYgMCAyLjA0Ni41NDVhNC4xNCA0LjE0IDAgMCAxIDEuNTAxIDEuNDg1cS41NzguOTQxLjU3OCAyLjA5NSAwIC40OC0uMTMyIDEuMDQuNjYuNjEgMS4wMjMgMS40MTkuMzYzLjc5Mi4zNjMgMS42NjYgMCAuODkyLS4zOCAxLjcxN2E0LjMgNC4zIDAgMCAxLTEuMDcyIDEuNDM1IDMuOCAzLjggMCAwIDEtMS41ODQuODI1IDMuOCAzLjggMCAwIDEtLjc3NSAxLjY4MyA0LjA2IDQuMDYgMCAwIDEtMS40MzYgMS4xODggNC4wNCA0LjA0IDAgMCAxLTEuODMyLjQyOW0tNC4wNzYtMi4wNjJxLjgyNSAwIDEuNDM1LS4zNDdsMy4xMDMtMS43ODJhLjM2LjM2IDAgMCAwIC4xNjQtLjMxM3YtMS40Mkw3Ljg4MSAxNC42MmEuNjcuNjcgMCAwIDEtLjcyNiAwbC0zLjExOC0xLjc5OGEuNS41IDAgMCAxLS4wMTcuMTE1di4xOThxMCAuODQxLjM5NiAxLjU1MS40MTMuNjkzIDEuMTM5IDEuMDg5YTMuMiAzLjIgMCAwIDAgMS42MTcuNDEybS4xNjUtMi42OWEuNC40IDAgMCAwIC4xODEuMDVxLjA4MyAwIC4xNjUtLjA1bDEuMjM4LS43MS0zLjk3Ny0yLjMxYS43LjcgMCAwIDEtLjM2My0uNjQzdi0zLjU4cS0uODI1LjM2Mi0xLjMyIDEuMTIyYTIuOSAyLjkgMCAwIDAtLjQ5NSAxLjY1cTAgLjgwOS40MTMgMS41NS40MTIuNzQzIDEuMDcyIDEuMTIzem0zLjkxIDMuNjYzcS44NzUgMCAxLjU4NS0uMzk2YTIuOTYgMi45NiAwIDAgMCAxLjUzNC0yLjY0di0zLjU2NGEuMzIuMzIgMCAwIDAtLjE2NS0uMjk3bC0xLjI1NC0uNzI2djQuNjA0YS43LjcgMCAwIDEtLjM2My42NDNsLTMuMTE5IDEuNzk5YTMgMyAwIDAgMCAxLjc4My41NzdtLjYyNy02LjAzOVY4Ljg3OEwxMC4wMSA3LjgyMiA4LjEyOSA4Ljg3OHYyLjI0NGwxLjg4MSAxLjA1NnpNNy4wNTcgNS44NTlhLjcuNyAwIDAgMSAuMzYzLS42NDRsMy4xMTktMS43OThhMyAzIDAgMCAwLTEuNzgyLS41NzhxLS44NzQgMC0xLjU4NC4zOTZBMi45NiAyLjk2IDAgMCAwIDYuMDUgNC4zMjRhMy4wNyAzLjA3IDAgMCAwLS4zOTYgMS41NTF2My41NDdxMCAuMTk5LjE2NS4zMTRsMS4yMzcuNzI2em04LjM4MyA3Ljg4N3EuODI1LS4zNjQgMS4zMDMtMS4xMjMuNDk1LS43NTguNDk1LTEuNjVhMy4xNSAzLjE1IDAgMCAwLS40MTItMS41NXEtLjQxMy0uNzQzLTEuMDczLTEuMTIzbC0zLjA4Ni0xLjc4MnEtLjA5OS0uMDY1LS4xODEtLjA0OWEuMy4zIDAgMCAwLS4xNjUuMDVsLTEuMjM4LjY5MiAzLjk5MyAyLjMyN2EuNi42IDAgMCAxIC4yNjQuMjY0LjY0LjY0IDAgMCAxIC4xLjM2M3ptLTMuMzE3LTguMzgyYS42My42MyAwIDAgMSAuNzI2IDBsMy4xMzUgMS44MzF2LS4yOTdxMC0uNzkyLS4zOTYtMS41MDFhMi44NiAyLjg2IDAgMCAwLTEuMTA1LTEuMTU1cS0uNzEtLjQzLTEuNjUtLjQzLS44MjUgMC0xLjQzNi4zNDdMOC4yOTQgNS45NDFhLjM2LjM2IDAgMCAwLS4xNjUuMzE0djEuNDE4eiIvPjwvc3ZnPg==&labelColor=0d1117" alt="Codex Status" />
-  </a>
-</p>
+### `~/studio/live`
 
-<p align="center">
-  <sub>AND AT HOME</sub><br>
-  <a href="https://www.home-assistant.io" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/finley-ptz/a10eb8d7ccf0d524f331f31c36215655/raw/home.json&style=for-the-badge&logo=homeassistant&logoColor=white&labelColor=0d1117" alt="Home Assistant Status" />
-  </a>
-</p>
+<p align="center"><img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/finley-ptz/a10eb8d7ccf0d524f331f31c36215655/raw/coding.json&style=for-the-badge&logo=claude&logoColor=white&labelColor=202022" alt="Claude Code Status" /> <img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/finley-ptz/a10eb8d7ccf0d524f331f31c36215655/raw/codex.json&style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEuNjggMS43NSAxNi42NSAxNi41Ij48cGF0aCBkPSJNMTEuMjQ4IDE4LjI1cS0uODI1IDAtMS41NjgtLjMxNGE0LjMgNC4zIDAgMCAxLTEuMzItLjg3NCA0IDQgMCAwIDEtMS4zMDQuMjE0IDQgNCAwIDAgMS0yLjA0Ni0uNTQ0IDQuMjcgNC4yNyAwIDAgMS0xLjUxOC0xLjQ4NSA0IDQgMCAwIDEtLjU2LTIuMDk1cTAtLjQ4LjEzMS0xLjA0QTQuNCA0LjQgMCAwIDEgMi4wNCAxMC43MWE0LjA3IDQuMDcgMCAwIDEgLjAxNy0zLjQgNC4yIDQuMiAwIDAgMSAxLjA1Ni0xLjQxOCAzLjggMy44IDAgMCAxIDEuNi0uODQyIDMuOSAzLjkgMCAwIDEgLjc2LTEuNjgzcS41OTMtLjc1OSAxLjQ1MS0xLjE4OGE0LjA0IDQuMDQgMCAwIDEgMS44MzItLjQyOXEuODI1IDAgMS41NjcuMzEzLjc0Mi4zMTQgMS4zMi44NzVhNCA0IDAgMCAxIDEuMzA0LS4yMTVxMS4xMDYgMCAyLjA0Ni41NDVhNC4xNCA0LjE0IDAgMCAxIDEuNTAxIDEuNDg1cS41NzguOTQxLjU3OCAyLjA5NSAwIC40OC0uMTMyIDEuMDQuNjYuNjEgMS4wMjMgMS40MTkuMzYzLjc5Mi4zNjMgMS42NjYgMCAuODkyLS4zOCAxLjcxN2E0LjMgNC4zIDAgMCAxLTEuMDcyIDEuNDM1IDMuOCAzLjggMCAwIDEtMS41ODQuODI1IDMuOCAzLjggMCAwIDEtLjc3NSAxLjY4MyA0LjA2IDQuMDYgMCAwIDEtMS40MzYgMS4xODggNC4wNCA0LjA0IDAgMCAxLTEuODMyLjQyOW0tNC4wNzYtMi4wNjJxLjgyNSAwIDEuNDM1LS4zNDdsMy4xMDMtMS43ODJhLjM2LjM2IDAgMCAwIC4xNjQtLjMxM3YtMS40Mkw3Ljg4MSAxNC42MmEuNjcuNjcgMCAwIDEtLjcyNiAwbC0zLjExOC0xLjc5OGEuNS41IDAgMCAxLS4wMTcuMTE1di4xOThxMCAuODQxLjM5NiAxLjU1MS40MTMuNjkzIDEuMTM5IDEuMDg5YTMuMiAzLjIgMCAwIDAgMS42MTcuNDEybS4xNjUtMi42OWEuNC40IDAgMCAwIC4xODEuMDVxLjA4MyAwIC4xNjUtLjA1bDEuMjM4LS43MS0zLjk3Ny0yLjMxYS43LjcgMCAwIDEtLjM2My0uNjQzdi0zLjU4cS0uODI1LjM2Mi0xLjMyIDEuMTIyYTIuOSAyLjkgMCAwIDAtLjQ5NSAxLjY1cTAgLjgwOS40MTMgMS41NS40MTIuNzQzIDEuMDcyIDEuMTIzem0zLjkxIDMuNjYzcS44NzUgMCAxLjU4NS0uMzk2YTIuOTYgMi45NiAwIDAgMCAxLjUzNC0yLjY0di0zLjU2NGEuMzIuMzIgMCAwIDAtLjE2NS0uMjk3bC0xLjI1NC0uNzI2djQuNjA0YS43LjcgMCAwIDEtLjM2My42NDNsLTMuMTE5IDEuNzk5YTMgMyAwIDAgMCAxLjc4My41NzdtLjYyNy02LjAzOVY4Ljg3OEwxMC4wMSA3LjgyMiA4LjEyOSA4Ljg3OHYyLjI0NGwxLjg4MSAxLjA1NnpNNy4wNTcgNS44NTlhLjcuNyAwIDAgMSAuMzYzLS42NDRsMy4xMTktMS43OThhMyAzIDAgMCAwLTEuNzgyLS41NzhxLS44NzQgMC0xLjU4NC4zOTZBMi45NiAyLjk2IDAgMCAwIDYuMDUgNC4zMjRhMy4wNyAzLjA3IDAgMCAwLS4zOTYgMS41NTF2My41NDdxMCAuMTk5LjE2NS4zMTRsMS4yMzcuNzI2em04LjM4MyA3Ljg4N3EuODI1LS4zNjQgMS4zMDMtMS4xMjMuNDk1LS43NTguNDk1LTEuNjVhMy4xNSAzLjE1IDAgMCAwLS40MTItMS41NXEtLjQxMy0uNzQzLTEuMDczLTEuMTIzbC0zLjA4Ni0xLjc4MnEtLjA5OS0uMDY1LS4xODEtLjA0OWEuMy4zIDAgMCAwLS4xNjUuMDVsLTEuMjM4LjY5MiAzLjk5MyAyLjMyN2EuNi42IDAgMCAxIC4yNjQuMjY0LjY0LjY0IDAgMCAxIC4xLjM2M3ptLTMuMzE3LTguMzgyYS42My42MyAwIDAgMSAuNzI2IDBsMy4xMzUgMS44MzF2LS4yOTdxMC0uNzkyLS4zOTYtMS41MDFhMi44NiAyLjg2IDAgMCAwLTEuMTA1LTEuMTU1cS0uNzEtLjQzLTEuNjUtLjQzLS44MjUgMC0xLjQzNi4zNDdMOC4yOTQgNS45NDFhLjM2LjM2IDAgMCAwLS4xNjUuMzE0djEuNDE4eiIvPjwvc3ZnPg==&labelColor=202022" alt="Codex Status" /> <img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/finley-ptz/a10eb8d7ccf0d524f331f31c36215655/raw/home.json&style=for-the-badge&logo=homeassistant&logoColor=white&labelColor=202022" alt="Home Assistant Status" /></p>
 
-<br>
+<p align="center"><a href="https://github.com/finley-ptz/github-live-status-badges"><b>Look how I built this ↗</b></a><br><sub>macOS · Home Assistant · GitHub Gists · Shields.io</sub></p>
 
-<p align="center">
-  🌐 Building <b>my own new website</b><br>
-  🌱 Learning <b>pretty much anything</b> — bear with me
-</p>
+### `~/activity`
 
-<p align="center">
-  <a href="https://www.last.fm/user/finley-ptz" target="_blank" rel="noreferrer">
-    <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=finley-ptz&count=3&width=750&radius=0&header=0&time=0&logo=0&profile=off&username=0&avatar=0&loved=off" alt="Last.fm recently played" />
-  </a>
-</p>
+![37 active days and 601 contributions over the past year, as of December 28, 2026](activity.png)
 
+<sub>Snapshot · Each lit square marks a day I contributed on GitHub.</sub>
 
-<h3 align="center">Connect with me</h3>
-<p align="center">
-  <a href="https://x.com/DEIN_HANDLE" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/x/000000/ffffff" alt="X / Twitter" width="32" height="32" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/DEIN_HANDLE" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="32" height="32" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/DEIN_HANDLE" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="32" height="32" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://youtube.com/@DEIN_HANDLE" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="32" height="32" /></a>
-</p>
-
-<br>
-
-<h3 align="center">Languages and Tools</h3>
+### `~/stack`
 
 <table align="center">
   <tr>
@@ -118,3 +82,7 @@
     </td>
   </tr>
 </table>
+
+### `~/studio/recently-played`
+
+<p align="center"><a href="https://www.last.fm/user/finley-ptz"><img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=finley-ptz&count=3&width=750&radius=0&header=0&time=0&logo=0&profile=off&username=0&avatar=0&loved=off" alt="Last.fm recently played" /></a></p>
